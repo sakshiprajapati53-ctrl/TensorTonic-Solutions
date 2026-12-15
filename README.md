@@ -36,6 +36,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Forward Diffusion Sample | Implement the closed-form DDPM forward process that jumps a clean image straight to any noise level in one step. | https://www.tensortonic.com/problems/diffusion-l02-forward-diffusion-sample |
 | Sinusoidal Timestep Embedding | Turn integer diffusion timesteps into sinusoidal feature vectors with geometric frequencies, the way DDPM U-Nets do. | https://www.tensortonic.com/problems/diffusion-l03-sinusoidal-timestep-embedding |
 | Implement Dot Product | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. | https://www.tensortonic.com/problems/dot-product |
+| Calculate Eigenvalues of a Matrix | Calculate the eigenvalues of a square matrix and return them in the format required by the numerical contract. | https://www.tensortonic.com/problems/eigenvalues |
 | Compute Entropy for a Node | Compute decision-tree node entropy from class labels using empirical class probabilities and base-two logarithms. | https://www.tensortonic.com/problems/entropy-node |
 | Expected Value (Discrete Distribution) | Compute the expected value of a discrete distribution from matched outcomes and normalized probabilities. | https://www.tensortonic.com/problems/expected-value-discrete |
 | Implement Gradient Descent for a 1D Quadratic | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. | https://www.tensortonic.com/problems/gradient-descent-quadratic |
