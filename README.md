@@ -84,6 +84,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 | [Create Searchable Chunk Embeddings](https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Merge the Most Frequent Pair](https://www.tensortonic.com/projects/tiny-gpt/gpt-bpe-merge-step?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/prajapatisak53?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
